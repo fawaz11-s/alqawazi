@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "مطاعم القوازي",
+    "slug": "alqawazi",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.alqawazi.restaurant"
+    },
+    "android": {
+      "package": "com.alqawazi.restaurant",
+      "adaptiveIcon": {
+        "backgroundColor": "#4A1020"
+      }
+    }
+  }
+}
